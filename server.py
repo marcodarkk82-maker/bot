@@ -4,7 +4,7 @@ from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 USER = "admin"
-PASSWORD = "BaseHTTPrequest8080"                 # keng tarqalgan parol, o'zgartirmang
+PASSWORD = "sunshine123"                 # keng tarqalgan parol, o'zgartirmang
 FLAG = "FLAG{yomayo_topdiz}"     # buni o'zgartiring
 
 API = "/api/v1/status-k3"
