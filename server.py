@@ -5,7 +5,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 USER = "admin"
 PASSWORD = "sunshine123"                 # keng tarqalgan parol, o'zgartirmang
-FLAG = "FLAG{yomayo_topdiz}"     # buni o'zgartiring
+FLAG = "FLAG{zxr_9k2x_win}"     # buni o'zgartiring
 
 API = "/api/v1/status-k3"
 API2 = "/api/v2/vault-m4"
